@@ -1,7 +1,0 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.ESP32Camera" parent="Theme.Material3.Dark.NoActionBar">
-        <!-- Always dark, regardless of system light/dark setting. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
-    </style>
-</resources>
