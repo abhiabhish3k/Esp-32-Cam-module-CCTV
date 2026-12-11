@@ -11,7 +11,7 @@ android {
     defaultConfig {
         applicationId = "com.mkk.esp32camera"
         minSdk = 26
-        targetSdk = 37
+        targetSdk = 36
         versionCode = 2
         versionName = "1.1.0"
 
